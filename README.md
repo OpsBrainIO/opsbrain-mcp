@@ -1,5 +1,7 @@
 # OpsBrain MCP server
 
+[![AllMCPs Verified](https://allmcps.com/api/badge/opsbrain)](https://allmcps.com/mcp/opsbrain?verify=4d56150b-c868-41e3-9d8c-aa17ba954994)
+
 OpsBrain keeps how a frontline team does its work: step-by-step workflows, the runs where people work through them on their phones, and the flags they raise when something on the floor is wrong. This MCP server lets an AI assistant look all of that up, and act on it when you allow it.
 
 Ask "Which steps of the cycle count get skipped most this month?" and the assistant calls `get_workflow_insights` and answers from your own runs, using the version of the procedure your team runs today.
