@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "opsbrain": {
+      "url": "https://app.opsbrain.io/mcp",
+      "headers": { "Authorization": "Bearer obk_..." }
+    }
+  }
+}

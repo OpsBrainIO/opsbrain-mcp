@@ -1,0 +1,41 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.opsbrain/mcp",
+  "title": "OpsBrain",
+  "description": "Your team's SOPs, runs, flags and insights from OpsBrain, for AI assistants. API key auth.",
+  "version": "1.0.0",
+  "websiteUrl": "https://opsbrain.io/developers/mcp",
+  "repository": {
+    "url": "https://github.com/OpsBrainIO/opsbrain-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://opsbrain.io/android-chrome-512x512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.opsbrain.io/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer followed by an OpsBrain API key. Managers create keys under Integrations, API keys.",
+          "value": "Bearer {api_key}",
+          "isRequired": true,
+          "isSecret": true,
+          "variables": {
+            "api_key": {
+              "description": "OpsBrain API key, starts with obk_",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
